@@ -1,0 +1,26 @@
+
+========================================
+       FINAL CAMPAIGN SUMMARY REPORT
+========================================
+
+Total Campaigns: 20
+
+Total Impressions: 302000
+
+Total Clicks: 14650
+
+Total Conversions: 1690
+
+Total Advertising Spend: Rs. 51650
+
+Best Performing Campaign (By CTR):
+Summer Sale - 5.0%
+
+Worst Performing Campaign (By CTR):
+Zero Click Test - 0.0%
+
+Total Data Quality Flags: 6
+
+========================================
+          REPORT COMPLETED
+========================================
